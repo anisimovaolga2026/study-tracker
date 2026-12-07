@@ -18,17 +18,17 @@ services:
       - key: SECRET_KEY
         generateValue: true  # Render згенерує випадковий ключ
       - key: CORS_ORIGINS
-        sync: false          # URL фронтенду, напр. https://studytracker-web.onrender.com
+        value: https://studytracker-kpi.onrender.com
 
   - type: web
-    name: studytracker-web
+    name: studytracker-kpi
     runtime: static
     rootDir: frontend
     buildCommand: npm ci && npm run build
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        sync: false          # URL бекенду + /api, напр. https://studytracker-api.onrender.com/api
+        value: https://studytracker-api-rqer.onrender.com/api
     routes:
       - type: rewrite
         source: /*

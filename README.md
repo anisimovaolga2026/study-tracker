@@ -2,7 +2,7 @@
 
 Система управління навчанням студентської групи: спільні предмети й завдання для всієї групи, особистий прогрес кожного студента та зберігання навчальних файлів (PDF, DOCX, зображення) безпосередньо в базі даних.
 
-**Демо:** https://studytracker-web-lx6h.onrender.com · API: https://studytracker-api-rqer.onrender.com/docs
+**Демо:** https://studytracker-kpi.onrender.com · API: https://studytracker-api-rqer.onrender.com/docs
 
 Це друга версія проєкту, побудована на документоорієнтованій БД **MongoDB**. Перша версія (V1) реалізована на реляційній PostgreSQL. Перехід до MongoDB зумовлений потребою зберігати файли, прив'язані до предметів.
 
@@ -116,13 +116,13 @@ npm run dev
 | Сервіс | Що це |
 |---|---|
 | `studytracker-api` | Backend (FastAPI) |
-| `studytracker-web` | Frontend (статичний сайт) |
+| `studytracker-kpi` | Frontend (статичний сайт) |
 
 1. **MongoDB Atlas** → Network Access → Add IP Address → `0.0.0.0/0` (у Render безкоштовного тарифу немає фіксованих IP).
 2. **Render** → увійти через GitHub → New → Blueprint → обрати цей репозиторій.
 3. Заповнити змінні:
    - `MONGODB_URL` — рядок підключення з Atlas;
-   - `CORS_ORIGINS` — адреса фронтенду, напр. `https://studytracker-web.onrender.com`;
+   - `CORS_ORIGINS` — адреса фронтенду, напр. `https://studytracker-kpi.onrender.com`;
    - `VITE_API_URL` — адреса бекенду з `/api`, напр. `https://studytracker-api.onrender.com/api`.
 4. Якщо Render дав сервісам інші адреси, виправте `CORS_ORIGINS` і `VITE_API_URL` у налаштуваннях сервісів і зробіть Manual Deploy фронтенду (змінні `VITE_*` вшиваються під час збірки).
 5. Одразу зареєструйтеся першим — перший користувач стає адміном.
